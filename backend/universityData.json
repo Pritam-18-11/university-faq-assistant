@@ -1,0 +1,224 @@
+{
+  "university_name": "TechVista University",
+  "location": "Silicon Valley, California",
+  "established": 2010,
+  "total_students": 12500,
+  "motto": "Innovation Meets Education",
+  
+  "courses": {
+    "undergraduate": [
+      {
+        "code": "CS101",
+        "name": "Introduction to Computer Science",
+        "credits": 4,
+        "prerequisites": "None",
+        "description": "Fundamentals of programming, algorithms, and data structures using Python."
+      },
+      {
+        "code": "CS201",
+        "name": "Data Structures and Algorithms",
+        "credits": 4,
+        "prerequisites": "CS101",
+        "description": "Advanced data structures, algorithm design, complexity analysis."
+      },
+      {
+        "code": "CS301",
+        "name": "Artificial Intelligence",
+        "credits": 4,
+        "prerequisites": "CS201",
+        "description": "Machine learning, neural networks, natural language processing."
+      },
+      {
+        "code": "BUS101",
+        "name": "Business Fundamentals",
+        "credits": 3,
+        "prerequisites": "None",
+        "description": "Introduction to business management, marketing, and entrepreneurship."
+      },
+      {
+        "code": "ENG201",
+        "name": "Technical Writing",
+        "credits": 3,
+        "prerequisites": "None",
+        "description": "Professional communication, documentation, and presentation skills."
+      }
+    ],
+    "graduate": [
+      {
+        "code": "CS501",
+        "name": "Advanced Machine Learning",
+        "credits": 4,
+        "prerequisites": "CS301 or equivalent",
+        "description": "Deep learning, reinforcement learning, AI ethics."
+      },
+      {
+        "code": "MBA510",
+        "name": "Strategic Management",
+        "credits": 3,
+        "prerequisites": "Bachelor's degree",
+        "description": "Corporate strategy, competitive analysis, business growth."
+      }
+    ]
+  },
+
+  "academic_calendar": {
+    "fall_semester": {
+      "start_date": "August 25, 2025",
+      "end_date": "December 15, 2025",
+      "registration_deadline": "August 10, 2025",
+      "midterm_week": "October 14-18, 2025",
+      "final_exams": "December 9-15, 2025"
+    },
+    "spring_semester": {
+      "start_date": "January 15, 2026",
+      "end_date": "May 10, 2026",
+      "registration_deadline": "January 5, 2026",
+      "midterm_week": "March 9-13, 2026",
+      "final_exams": "May 4-10, 2026"
+    },
+    "summer_session": {
+      "start_date": "June 1, 2026",
+      "end_date": "July 31, 2026",
+      "registration_deadline": "May 20, 2026"
+    }
+  },
+
+  "campus_facilities": [
+    {
+      "name": "Central Library",
+      "hours": "Monday-Friday 7AM-11PM, Weekend 9AM-9PM",
+      "services": ["Study rooms", "Computer lab", "Printing", "Book rental", "Research assistance"],
+      "location": "Main Campus, Building A"
+    },
+    {
+      "name": "Student Recreation Center",
+      "hours": "Daily 6AM-10PM",
+      "services": ["Gym", "Swimming pool", "Basketball courts", "Yoga classes", "Personal training"],
+      "location": "West Campus"
+    },
+    {
+      "name": "Career Services Center",
+      "hours": "Monday-Friday 9AM-5PM",
+      "services": ["Resume review", "Mock interviews", "Job postings", "Career counseling", "Internship matching"],
+      "location": "Main Campus, Building C, Room 201"
+    },
+    {
+      "name": "Health & Wellness Center",
+      "hours": "Monday-Friday 8AM-6PM",
+      "services": ["Medical care", "Mental health counseling", "Pharmacy", "Health insurance help"],
+      "location": "East Campus"
+    }
+  ],
+
+  "financial_aid": {
+    "types": [
+      {
+        "name": "Merit Scholarship",
+        "amount": "$5,000 - $15,000 per year",
+        "eligibility": "GPA 3.5+ or SAT 1400+",
+        "renewable": true
+      },
+      {
+        "name": "Need-Based Grant",
+        "amount": "Up to $10,000 per year",
+        "eligibility": "FAFSA required, based on family income",
+        "renewable": true
+      },
+      {
+        "name": "Work-Study Program",
+        "amount": "$12-18 per hour, up to 20 hours/week",
+        "eligibility": "All students, apply through student portal",
+        "renewable": true
+      }
+    ],
+    "application_deadline": "March 1st for priority consideration",
+    "fafsa_code": "012345",
+    "contact": "financialaid@techvista.edu"
+  },
+
+  "housing": {
+    "options": [
+      {
+        "name": "Freshman Halls",
+        "type": "Double occupancy dorms",
+        "cost": "$8,500 per semester",
+        "amenities": ["Shared bathroom", "Common lounge", "Laundry", "Meal plan required"]
+      },
+      {
+        "name": "University Apartments",
+        "type": "2-4 bedroom apartments",
+        "cost": "$6,000 per semester (per person)",
+        "amenities": ["Private bathroom", "Kitchen", "Living room", "Laundry in unit"]
+      },
+      {
+        "name": "Off-Campus Housing",
+        "type": "Independent living",
+        "cost": "Varies ($700-1500/month typical)",
+        "amenities": ["Student housing office provides listings and roommate matching"]
+      }
+    ],
+    "application_deadline": "May 1st for Fall, November 1st for Spring",
+    "contact": "housing@techvista.edu"
+  },
+
+  "academic_policies": {
+    "gpa_requirements": {
+      "good_standing": "2.0 minimum",
+      "dean_list": "3.5+",
+      "academic_probation": "Below 2.0 for one semester",
+      "dismissal": "Below 2.0 for two consecutive semesters"
+    },
+    "attendance": "Professors set individual policies, but 80% attendance typically required",
+    "add_drop": {
+      "add_deadline": "First week of semester",
+      "drop_deadline": "First two weeks (no W grade)",
+      "withdrawal_deadline": "Week 10 of semester (W grade appears on transcript)"
+    },
+    "graduation_requirements": {
+      "undergraduate": "120 credits minimum, 2.0 GPA",
+      "graduate": "36 credits minimum, 3.0 GPA"
+    },
+    "academic_integrity": "Zero tolerance for plagiarism and cheating. First offense: failing grade. Second offense: expulsion."
+  },
+
+  "admissions": {
+    "undergraduate": {
+      "application_deadline": "January 15th (Fall), October 1st (Spring)",
+      "requirements": ["High school transcript", "SAT/ACT scores", "2 recommendation letters", "Personal essay"],
+      "average_gpa": "3.6",
+      "average_sat": "1320",
+      "acceptance_rate": "65%"
+    },
+    "graduate": {
+      "application_deadline": "December 1st (Fall), September 1st (Spring)",
+      "requirements": ["Bachelor's degree", "GRE scores (some programs)", "3 recommendation letters", "Statement of purpose", "Resume"],
+      "average_gpa": "3.4",
+      "acceptance_rate": "55%"
+    }
+  },
+
+  "tuition_fees": {
+    "undergraduate": {
+      "in_state": "$12,000 per year",
+      "out_of_state": "$28,000 per year"
+    },
+    "graduate": {
+      "per_credit": "$850",
+      "typical_program": "$30,600 (36 credits)"
+    },
+    "fees": {
+      "student_activity": "$200 per semester",
+      "technology": "$150 per semester",
+      "health_insurance": "$1,800 per year (waivable with proof of coverage)"
+    }
+  },
+
+  "contact_info": {
+    "main_office": "(555) 123-4567",
+    "admissions": "admissions@techvista.edu",
+    "financial_aid": "financialaid@techvista.edu",
+    "registrar": "registrar@techvista.edu",
+    "it_helpdesk": "helpdesk@techvista.edu",
+    "campus_safety": "(555) 123-9911 (24/7)"
+  }
+}

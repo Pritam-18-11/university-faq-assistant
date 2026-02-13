@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVista University - FAQ Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">🎓</div>
+                    <div class="header-text">
+                        <h1>TechVista University</h1>
+                        <p class="subtitle">FAQ Assistant - Here to Help 24/7</p>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">AI Assistant Online</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Disclaimer Banner -->
+        <div class="disclaimer">
+            <span class="disclaimer-icon">ℹ️</span>
+            <p>This AI assistant provides general information. For official matters, please contact the appropriate university department.</p>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            
+            <!-- Welcome Message -->
+            <div class="welcome-message" id="welcomeMessage">
+                <div class="welcome-icon">👋</div>
+                <h2>Welcome to TechVista University!</h2>
+                <p>I'm your AI-powered FAQ assistant. Ask me anything about:</p>
+                <div class="suggestion-chips">
+                    <button class="chip" onclick="askQuestion('What courses are available?')">📚 Courses</button>
+                    <button class="chip" onclick="askQuestion('When does fall semester start?')">📅 Calendar</button>
+                    <button class="chip" onclick="askQuestion('Tell me about financial aid')">💰 Financial Aid</button>
+                    <button class="chip" onclick="askQuestion('What campus facilities are available?')">🏛️ Facilities</button>
+                    <button class="chip" onclick="askQuestion('Housing options?')">🏠 Housing</button>
+                    <button class="chip" onclick="askQuestion('How do I apply?')">📝 Admissions</button>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="messages" id="messagesContainer">
+                <!-- Messages will be added here dynamically -->
+            </div>
+
+            <!-- Loading Indicator -->
+            <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    placeholder="Ask me anything about TechVista University..."
+                    autocomplete="off"
+                />
+                <button id="sendButton" onclick="sendMessage()">
+                    <span class="send-icon">➤</span>
+                    <span class="send-text">Send</span>
+                </button>
+            </div>
+            <div class="input-hint">
+                Press Enter to send • Try asking about courses, deadlines, or campus services
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Built for Intel Hackathon 2026 | Powered by GenAI for GenZ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
