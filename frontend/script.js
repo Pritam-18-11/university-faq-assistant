@@ -3,7 +3,7 @@
 // DEMO VERSION WITH MOCK RESPONSES
 // ============================================
 
-const API_BASE_URL = 'http://localhost:3000/api';
+const API_BASE_URL = 'https://university-faq-assistant.onrender.com/api';
 
 const messagesContainer = document.getElementById('messagesContainer');
 const userInput = document.getElementById('userInput');
